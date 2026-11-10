@@ -1,0 +1,516 @@
+[
+  {
+    "musicbrainz_id": "8da127cc-c432-418f-b356-ef36210d82ac",
+    "name": "TWICE",
+    "sort_name": "TWICE",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean girl group",
+    "korean_aliases": [
+      "트와이스"
+    ],
+    "tags": [
+      "pop",
+      "dance",
+      "korean",
+      "j-pop",
+      "electronica",
+      "girl group",
+      "female vocals",
+      "dance-pop",
+      "k-pop",
+      "r&b",
+      "3rd gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "05cbaf37-6dc2-4f71-a0ce-d633447d90c3",
+    "name": "東方神起",
+    "sort_name": "Tohoshinki",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "동방신기"
+    ],
+    "tags": [
+      "rock",
+      "pop",
+      "dance",
+      "korean",
+      "j-pop",
+      "kpop",
+      "jpop",
+      "ballad",
+      "k-pop",
+      "boy group",
+      "male vocals",
+      "cpop",
+      "mid-tempo",
+      "dbsk",
+      "trot",
+      "cleanup script",
+      "2nd gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "bce172fc-51bb-43f7-9a25-b406a0a581d5",
+    "name": "ITZY",
+    "sort_name": "ITZY",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean girl group",
+    "korean_aliases": [
+      "있지"
+    ],
+    "tags": [
+      "korean",
+      "girl group",
+      "k-pop",
+      "girlsband",
+      "4th gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "70e5098b-c4ae-4cd7-9799-3c1b9b57c753",
+    "name": "SHINee",
+    "sort_name": "SHINee",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "샤이니"
+    ],
+    "tags": [
+      "j-pop",
+      "deep house",
+      "ballad",
+      "new jack swing",
+      "k-pop",
+      "boy group",
+      "edm",
+      "r&b",
+      "2nd gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "1ee37742-1e3d-4e61-84d2-bc85f4c1459a",
+    "name": "LE SSERAFIM",
+    "sort_name": "LE SSERAFIM",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "르세라핌"
+    ],
+    "tags": [
+      "girl group",
+      "k-pop",
+      "4th gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "a13898e2-e488-498e-a89c-d0e920f74d4d",
+    "name": "SUPER JUNIOR",
+    "sort_name": "SUPER JUNIOR",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "슈퍼주니어"
+    ],
+    "tags": [
+      "electronic",
+      "dance",
+      "k-pop",
+      "boy group",
+      "r&b",
+      "2nd gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "9d17d14a-e81c-410e-a90b-b02b0a9de6f8",
+    "name": "NCT 127",
+    "sort_name": "NCT 127",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "엔시티 127"
+    ],
+    "tags": [
+      "k-pop",
+      "boy band",
+      "boy group",
+      "3rd gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "b3785a55-2cf6-497d-b8e3-cfa21a36f997",
+    "name": "EXO",
+    "sort_name": "EXO",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean-Chinese boy group",
+    "korean_aliases": [
+      "엑소"
+    ],
+    "tags": [
+      "kpop",
+      "k-pop",
+      "boy band",
+      "boy group",
+      "checkme recordings",
+      "3rd gen k-pop",
+      "boysband"
+    ]
+  },
+  {
+    "musicbrainz_id": "e04d239e-9fa8-49b3-b9b7-9e439c3cb1d1",
+    "name": "SEVENTEEN",
+    "sort_name": "SEVENTEEN",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean boy group",
+    "korean_aliases": [
+      "세븐틴"
+    ],
+    "tags": [
+      "k-pop",
+      "boy band",
+      "boy group",
+      "3rd gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+    "name": "BTS",
+    "sort_name": "BTS",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean boy group",
+    "korean_aliases": [
+      "방탄소년단"
+    ],
+    "tags": [
+      "pop",
+      "dance",
+      "korean",
+      "hip hop",
+      "k-pop",
+      "english",
+      "boy band",
+      "boy group",
+      "teen pop",
+      "2010s",
+      "bots",
+      "fixme label mess",
+      "bot",
+      "corean",
+      "2020s",
+      "3rd gen k-pop",
+      "ai slop"
+    ]
+  },
+  {
+    "musicbrainz_id": "9f6a8346-15f3-4ec4-a632-f5270b0945a3",
+    "name": "GOT7",
+    "sort_name": "GOT7",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [],
+    "tags": [
+      "boy band",
+      "boy group",
+      "3rd gen k-pop",
+      "k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "9b94ac1a-b997-4414-9385-96178b5ef99c",
+    "name": "2PM",
+    "sort_name": "2PM",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "Korean group",
+    "korean_aliases": [
+      "투피엠"
+    ],
+    "tags": [
+      "2010s",
+      "k-pop",
+      "dance-pop",
+      "boy group"
+    ]
+  },
+  {
+    "musicbrainz_id": "b51c672b-85e0-48fe-8648-470a2422229f",
+    "name": "aespa",
+    "sort_name": "aespa",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "에스파"
+    ],
+    "tags": [
+      "pop",
+      "noise",
+      "experimental",
+      "electropop",
+      "girl group",
+      "dance-pop",
+      "k-pop",
+      "contemporary r&b",
+      "2020s",
+      "ambient noise wall",
+      "4th gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "b6b21b0c-a706-4b46-a929-bd4d21b06cad",
+    "name": "MONSTA X",
+    "sort_name": "MONSTA X",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean boy group",
+    "korean_aliases": [
+      "몬스타엑스"
+    ],
+    "tags": [
+      "k-pop",
+      "boy band",
+      "boy group",
+      "3rd gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "ec2bcb77-b9a1-49e2-bfe7-419586bbef48",
+    "name": "BIGBANG",
+    "sort_name": "BIGBANG",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean boy band",
+    "korean_aliases": [
+      "빅뱅"
+    ],
+    "tags": [
+      "pop",
+      "hip hop",
+      "kpop",
+      "2000s",
+      "k-pop",
+      "boy group",
+      "yg family",
+      "2010s",
+      "2nd gen k-pop",
+      "alliteration"
+    ]
+  },
+  {
+    "musicbrainz_id": "eee862ac-0d4d-441c-94fe-9e2c681d7a48",
+    "name": "GFRIEND",
+    "sort_name": "GFRIEND",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [],
+    "tags": [
+      "kpop",
+      "girl group",
+      "k-pop",
+      "3rd gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "2d623e82-73e2-4179-9c44-e963980f2d58",
+    "name": "NMIXX",
+    "sort_name": "NMIXX",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [],
+    "tags": [
+      "girl group",
+      "k-pop",
+      "4th gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "48646387-1664-4c9a-9139-9bfd091b823c",
+    "name": "BLACKPINK",
+    "sort_name": "BLACKPINK",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "블랙핑크"
+    ],
+    "tags": [
+      "pop",
+      "dance",
+      "hip hop",
+      "j-pop",
+      "girl group",
+      "female vocals",
+      "k-pop",
+      "2010s",
+      "asian pop",
+      "2020s",
+      "3rd gen k-pop",
+      "girl crush"
+    ]
+  },
+  {
+    "musicbrainz_id": "9102bdf6-b03e-4470-9f78-12127c4995cc",
+    "name": "Apink",
+    "sort_name": "Apink",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "에이핑크"
+    ],
+    "tags": [
+      "2nd gen k-pop",
+      "girl group",
+      "k-pop",
+      "girlsband",
+      "kpop"
+    ]
+  },
+  {
+    "musicbrainz_id": "dea836e0-66dd-4285-9cab-2272bcda93b8",
+    "name": "FTISLAND",
+    "sort_name": "FTISLAND",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [],
+    "tags": [
+      "pop rock",
+      "k-pop",
+      "boy group"
+    ]
+  },
+  {
+    "musicbrainz_id": "4f0cb3b7-6c06-4317-ae35-ddf3106a17ee",
+    "name": "Red Velvet",
+    "sort_name": "Red Velvet",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean girl group",
+    "korean_aliases": [
+      "레드벨벳"
+    ],
+    "tags": [
+      "j-pop",
+      "r&b",
+      "sm",
+      "k-pop",
+      "3rd gen k-pop",
+      "kpop",
+      "girl group",
+      "girlsband",
+      "sm entertainment"
+    ]
+  },
+  {
+    "musicbrainz_id": "142b343d-bf5a-428c-a64f-6d1a7566bbe9",
+    "name": "Stray Kids",
+    "sort_name": "Stray Kids",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean boy group",
+    "korean_aliases": [
+      "스트레이 키즈"
+    ],
+    "tags": [
+      "electropop",
+      "pop rap",
+      "k-pop",
+      "boy band",
+      "boy group",
+      "trap",
+      "trap edm",
+      "4th gen k-pop",
+      "boysband"
+    ]
+  },
+  {
+    "musicbrainz_id": "7728b64d-8925-4a1c-b684-a88c6194a241",
+    "name": "BTOB",
+    "sort_name": "BTOB",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "비투비"
+    ],
+    "tags": [
+      "k-pop",
+      "boy group"
+    ]
+  },
+  {
+    "musicbrainz_id": "a97f393a-13a7-4645-8bba-f10bd22d7228",
+    "name": "DREAMCATCHER",
+    "sort_name": "DREAMCATCHER",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "South Korean girl group",
+    "korean_aliases": [
+      "드림캐쳐"
+    ],
+    "tags": [
+      "rock",
+      "pop",
+      "girl group",
+      "ballad",
+      "k-pop",
+      "k-rock",
+      "edm",
+      "asian pop",
+      "3rd gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "9d027d72-790e-40ec-bbb7-61aa613457de",
+    "name": "TOMORROW X TOGETHER",
+    "sort_name": "TOMORROW X TOGETHER",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "투모로우바이투게더"
+    ],
+    "tags": [
+      "k-pop",
+      "boy band",
+      "boy group",
+      "4th gen k-pop"
+    ]
+  },
+  {
+    "musicbrainz_id": "49204a7a-ed85-407a-828f-6fd46f1d8126",
+    "name": "NewJeans",
+    "sort_name": "NewJeans",
+    "type": "Group",
+    "country": "KR",
+    "disambiguation": "",
+    "korean_aliases": [
+      "엔제이지",
+      "뉴진스"
+    ],
+    "tags": [
+      "kpop",
+      "girl group",
+      "k-pop",
+      "r&b",
+      "future bass",
+      "4th gen k-pop",
+      "throwback sound"
+    ]
+  }
+]
